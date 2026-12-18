@@ -13,7 +13,7 @@
   --line-2: rgba(255, 255, 255, 0.17);
   --ink: #e9eff6;
   --muted: #93a2b2;
-  --dim: #5f6d7c;
+  --dim: #7d8c9c;
   --accent: #f0a64a;
   --accent-dim: rgba(240, 166, 74, 0.13);
   --ok: #4fd1a5;
@@ -529,21 +529,22 @@ a {
 .dg-node .dg-sub {
   font-size: 10px;
   letter-spacing: 0.06em;
-  fill: #8695a5;
+  fill: #93a2b2;
 }
 .dg-node .dg-kicker {
   font-size: 8.5px;
   letter-spacing: 0.16em;
-  fill: #6c7b8b;
+  fill: #8b9aa9;
 }
 
 .dg-edge {
-  stroke: rgba(255, 255, 255, 0.22);
-  stroke-width: 1;
+  stroke: rgba(255, 255, 255, 0.32);
+  stroke-width: 1.2;
   fill: none;
 }
 .dg-edge--backup {
-  stroke: rgba(240, 166, 74, 0.55);
+  stroke: rgba(240, 166, 74, 0.62);
+  stroke-width: 1.2;
   stroke-dasharray: 4 5;
 }
 .dg-edge__label {
@@ -551,7 +552,7 @@ a {
   font-size: 8.5px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  fill: #6c7b8b;
+  fill: #8b9aa9;
 }
 
 /* reveal-on-scroll */
@@ -564,8 +565,9 @@ a {
   transform: translateY(6px);
 }
 .js .dg-edge {
-  stroke-dasharray: 0;
-  transform: none;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 .dg.is-live .dg-node,
 .dg.is-live .dg-wan,
@@ -575,28 +577,10 @@ a {
 }
 .dg.is-live .dg-edge {
   opacity: 1;
-  animation: draw 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-}
-.dg.is-live .dg-edge--backup {
-  animation: drawDash 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  transform: none;
 }
 
-@keyframes draw {
-  from {
-    stroke-dasharray: 0 400;
-  }
-  to {
-    stroke-dasharray: 400 0;
-  }
-}
-@keyframes drawDash {
-  from {
-    stroke-dasharray: 0 400;
-  }
-  to {
-    stroke-dasharray: 4 5;
-  }
-}
+
 
 /* stagger */
 .dg [data-d="0"] { transition-delay: 0.02s; animation-delay: 0.05s; }

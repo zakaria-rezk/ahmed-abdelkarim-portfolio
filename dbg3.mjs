@@ -1,0 +1,20 @@
+import puppeteer from 'puppeteer-core';
+const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'] });
+const p = await b.newPage();
+await p.setViewport({ width: 1440, height: 900 });
+await p.goto('https://ahmed-abdelkarim-portfolio.vercel.app/', { waitUntil: 'networkidle0' });
+await p.evaluate(() => { document.documentElement.style.scrollBehavior = 'auto'; });
+await new Promise(r => setTimeout(r, 2000));
+await p.evaluate(() => { const el = document.querySelector('.dg'); const y = el.getBoundingClientRect().top + window.scrollY - 40; window.scrollTo(0, y); });
+await new Promise(r => setTimeout(r, 3000));
+const st = await p.evaluate(() => {
+  const dg = document.querySelector('.dg');
+  const edge = dg.querySelector('.dg__desktop .dg-edge');
+  const node = dg.querySelector('.dg__desktop .dg-node');
+  const c = getComputedStyle(edge), n = getComputedStyle(node);
+  return { cls: dg.className, edgeOpacity: c.opacity, dash: c.strokeDasharray, off: c.strokeDashoffset, nodeOpacity: n.opacity, stroke: c.stroke };
+});
+console.log(st);
+const dg = await p.$('.dg');
+await dg.screenshot({ path: '/downloads/live/dbg-diagram.png' });
+await b.close();

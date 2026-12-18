@@ -30,7 +30,7 @@ export default function Page() {
 
       <header className="hdr">
         <div className="wrap hdr__in">
-          <a className="brand" href="#top" aria-label="Ahmed Abdelkarim Fadel, back to top">
+          <a className="brand" href="#top">
             <span className="brand__mark" aria-hidden="true">
               AA
             </span>
@@ -47,7 +47,7 @@ export default function Page() {
 
           <div className="hdr__right">
             <Clock />
-            <a className="btn" href={CV} download>
+            <a className="btn" href={CV} download aria-label="Download the CV as a PDF">
               <Download />
               <span>CV</span>
             </a>

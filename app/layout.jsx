@@ -21,7 +21,7 @@ const mono = localFont({
   adjustFontFallback: false,
 });
 
-const SITE = process.env.SITE_URL || 'https://ahmed-abdelkarim.vercel.app';
+const SITE = process.env.SITE_URL || 'https://ahmed-abdelkarim-portfolio.vercel.app';
 
 export const metadata = {
   metadataBase: new URL(SITE),
