@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+og.html
+qa.mjs
+qa2.mjs
+dbg.mjs
+og.mjs
+*.log

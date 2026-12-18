@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Inter;src:url('file:///tmp/pf/app/fonts/Inter.woff2') format('woff2');font-weight:100 900;}
+@font-face{font-family:JB;src:url('file:///tmp/pf/app/fonts/JetBrainsMono.woff2') format('woff2');font-weight:100 800;}
+*{margin:0;box-sizing:border-box}
+body{width:1200px;height:630px;background:#080b0f;color:#e9eff6;font-family:Inter,sans-serif;position:relative;overflow:hidden}
+.glow{position:absolute;inset:-40% 20% auto 20%;height:70%;background:radial-gradient(50% 50% at 50% 50%,rgba(240,166,74,.13),transparent 70%)}
+.frame{position:absolute;inset:36px;border:1px solid rgba(255,255,255,.09)}
+.mono{font-family:JB,monospace;letter-spacing:.16em;text-transform:uppercase;font-size:13px;color:#93a2b2}
+.top{position:absolute;left:76px;top:82px;display:flex;align-items:center;gap:12px}
+.dot{width:7px;height:7px;border-radius:50%;background:#4fd1a5;box-shadow:0 0 0 4px rgba(79,209,165,.14)}
+h1{position:absolute;left:74px;top:128px;font-size:72px;line-height:1.06;letter-spacing:-.035em;font-weight:600}
+.role{position:absolute;left:78px;top:396px;font-family:JB,monospace;font-size:17px;letter-spacing:.18em;text-transform:uppercase;color:#f0a64a}
+.stack{position:absolute;left:78px;top:444px;font-family:JB,monospace;font-size:15px;letter-spacing:.06em;color:#c3cedb}
+.foot{position:absolute;left:78px;bottom:78px;display:flex;gap:26px}
+.chip{font-family:JB,monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#93a2b2;border:1px solid rgba(255,255,255,.16);padding:7px 11px}
+svg{position:absolute;right:70px;top:120px;width:300px;height:390px}
+</style></head><body>
+<div class="glow"></div><div class="frame"></div>
+<div class="top"><span class="dot"></span><span class="mono">System Administrator — Egypt</span></div>
+<h1>Ahmed<br>Abdelkarim<br>Fadel</h1>
+<div class="role">IT Specialist · Seldar Holding</div>
+<div class="stack">VMware ESXi · Veeam · Acronis · Sophos · Cisco CUCM</div>
+<div class="foot"><span class="chip">300+ users</span><span class="chip">RHCSA</span><span class="chip">HCCDA</span></div>
+<svg viewBox="0 0 300 390" fill="none">
+  <rect x="60" y="6" width="180" height="34" stroke="rgba(255,255,255,.2)"/>
+  <text x="150" y="28" text-anchor="middle" font-family="JB" font-size="11" letter-spacing="3" fill="#93a2b2">WAN</text>
+  <path d="M150 40V70" stroke="rgba(255,255,255,.28)"/>
+  <rect x="30" y="70" width="240" height="56" stroke="rgba(240,166,74,.5)" fill="rgba(240,166,74,.06)"/>
+  <text x="46" y="94" font-family="JB" font-size="10" letter-spacing="1.6" fill="#6c7b8b">EDGE</text>
+  <text x="46" y="112" font-family="JB" font-size="12.5" fill="#dbe4ee">Sophos Firewall</text>
+  <path d="M80 126V162M150 126V162M220 126V162" stroke="rgba(255,255,255,.28)"/>
+  <rect x="8" y="162" width="120" height="64" stroke="rgba(255,255,255,.18)" fill="rgba(16,24,34,.9)"/>
+  <text x="20" y="182" font-family="JB" font-size="9" letter-spacing="1.4" fill="#6c7b8b">VIRTUAL</text>
+  <text x="20" y="200" font-family="JB" font-size="11.5" fill="#dbe4ee">ESXi · 2 hosts</text>
+  <text x="20" y="215" font-family="JB" font-size="9.5" fill="#8695a5">5 VMs each</text>
+  <rect x="140" y="162" width="152" height="64" stroke="rgba(255,255,255,.18)" fill="rgba(16,24,34,.9)"/>
+  <text x="152" y="182" font-family="JB" font-size="9" letter-spacing="1.4" fill="#6c7b8b">VOICE</text>
+  <text x="152" y="200" font-family="JB" font-size="11.5" fill="#dbe4ee">Cisco CUCM</text>
+  <text x="152" y="215" font-family="JB" font-size="9.5" fill="#8695a5">VoIP · standby</text>
+  <path d="M68 226V262" stroke="rgba(255,255,255,.28)"/>
+  <path d="M150 226V262" stroke="rgba(240,166,74,.6)" stroke-dasharray="4 5"/>
+  <path d="M216 226V262" stroke="rgba(255,255,255,.28)"/>
+  <rect x="8" y="262" width="120" height="58" stroke="rgba(255,255,255,.14)" fill="rgba(16,24,34,.9)"/>
+  <text x="20" y="281" font-family="JB" font-size="9" letter-spacing="1.4" fill="#6c7b8b">DIRECTORY</text>
+  <text x="20" y="299" font-family="JB" font-size="11" fill="#dbe4ee">Active Directory</text>
+  <rect x="140" y="262" width="152" height="58" stroke="rgba(240,166,74,.45)" fill="rgba(240,166,74,.05)"/>
+  <text x="152" y="281" font-family="JB" font-size="9" letter-spacing="1.4" fill="#6c7b8b">BACKUP</text>
+  <text x="152" y="299" font-family="JB" font-size="11" fill="#dbe4ee">Veeam · Acronis</text>
+  <path d="M68 320V348M150 320V348M216 320V348" stroke="rgba(255,255,255,.2)"/>
+  <rect x="8" y="348" width="284" height="34" stroke="rgba(255,255,255,.12)" stroke-dasharray="2 4"/>
+  <text x="20" y="370" font-family="JB" font-size="10.5" letter-spacing="1" fill="#c3cedb">300+ USERS</text>
+</svg>
+</body></html>

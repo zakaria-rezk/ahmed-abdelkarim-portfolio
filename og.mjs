@@ -1,0 +1,10 @@
+import puppeteer from 'puppeteer-core';
+const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'] });
+const p = await b.newPage();
+await p.setViewport({ width: 1200, height: 630 });
+await p.goto('file:///tmp/pf/og.html', { waitUntil: 'networkidle0' });
+await p.evaluate(() => document.fonts.ready);
+await new Promise(r => setTimeout(r, 300));
+await p.screenshot({ path: '/tmp/pf/public/og.png' });
+await b.close();
+console.log('og re-rendered');
